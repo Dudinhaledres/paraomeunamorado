@@ -1,0 +1,77 @@
+/* ===== Estilo geral ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: linear-gradient(to bottom right, #ffd6e8, #ffe6f0);
+    color: #333;
+}
+
+/* ===== Cabeçalho ===== */
+header h1 {
+    font-size: 3rem;
+    color: red;
+    margin: 50px 0 30px 0;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+header h1:hover {
+    transform: scale(1.05);
+}
+
+/* ===== Parágrafo ===== */
+p {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    padding: 0 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+p:hover {
+    transform: scale(1.02);
+}
+
+/* ===== Galeria ===== */
+.galeria {
+    display: flex;             /* coloca imagens lado a lado */
+    justify-content: center;   /* centraliza horizontalmente */
+    flex-wrap: nowrap;         /* mantém em uma única linha */
+    gap: 20px;                 /* espaço entre imagens */
+    padding: 20px;
+    overflow-x: auto;          /* permite rolagem se necessário */
+}
+
+/* ===== Imagens ===== */
+.galeria img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 18px 30px rgba(0,0,0,0.3);
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 1000px) {
+    .galeria img { width: 250px; height: 250px; }
+}
+
+@media (max-width: 700px) {
+    .galeria img { width: 200px; height: 200px; }
+}
+
+@media (max-width: 450px) {
+    .galeria img { width: 150px; height: 150px; }
+}
